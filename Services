@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Company Name</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            background: #0056b3;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        section {
+            margin-top: 30px;
+        }
+        .contact {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Your Company Name</h1>
+    <p>Professional Multi-Service Solutions</p>
+</header>
+
+<section>
+    <h2>About Us</h2>
+    <p>
+        We provide reliable and affordable services for residential and commercial clients.
+    </p>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+    <ul>
+        <li>Service 1</li>
+        <li>Service 2</li>
+        <li>Service 3</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Service Area</h2>
+    <p>Serving your local community and surrounding areas.</p>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: (555) 555-5555</p>
+    <p>Email: info@yourcompany.com</p>
+</section>
+
+</body>
+</html>
